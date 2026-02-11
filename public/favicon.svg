@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <!-- Root node (Action - blue) -->
+  <circle cx="16" cy="4" r="3.5" fill="#3B82F6"/>
+  <!-- Trunk -->
+  <line x1="16" y1="7.5" x2="16" y2="13" stroke="#6B7280" stroke-width="1.5"/>
+  <!-- Left branch -->
+  <line x1="16" y1="13" x2="8" y2="19" stroke="#6B7280" stroke-width="1.5"/>
+  <!-- Right branch -->
+  <line x1="16" y1="13" x2="24" y2="19" stroke="#6B7280" stroke-width="1.5"/>
+  <!-- Left leaf (Belief - amber) -->
+  <circle cx="8" cy="19" r="3" fill="#F59E0B"/>
+  <!-- Right leaf (Constraint - red) -->
+  <circle cx="24" cy="19" r="3" fill="#EF4444"/>
+  <!-- Left-left sub-branch -->
+  <line x1="8" y1="22" x2="4" y2="27" stroke="#6B7280" stroke-width="1.2"/>
+  <!-- Left-right sub-branch -->
+  <line x1="8" y1="22" x2="12" y2="27" stroke="#6B7280" stroke-width="1.2"/>
+  <!-- Sub-leaves -->
+  <circle cx="4" cy="27" r="2.5" fill="#EF4444"/>
+  <circle cx="12" cy="27" r="2.5" fill="#3B82F6"/>
+  <!-- Right sub-branch -->
+  <line x1="24" y1="22" x2="24" y2="27" stroke="#6B7280" stroke-width="1.2"/>
+  <circle cx="24" cy="27" r="2.5" fill="#3B82F6"/>
+</svg>
